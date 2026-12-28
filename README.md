@@ -13,7 +13,9 @@ This is a collection of well-received conference talks about AI coding and build
 1. [**60% of Our Data PRs Now Merge With No Human Review**](https://www.youtube.com/watch?v=MQiojLnK-E0): Chetas Joshi, AI Engineer Code Summit `28:00`
 1. [**AI Writes Code Faster Than Uber Can Merge It**](https://www.youtube.com/watch?v=hX140a5klW0): Preetam Dwivedi & Manjari Akella, AI Engineer Code Summit `27:35`
 1. [**All Code Is Slop (Except Mine)**](https://www.youtube.com/watch?v=O_zcc6Xl12g): Lauren Tan, AI Engineer Code Summit `17:31`
-1. [**State of Play: AI Coding Assistants**](https://www.youtube.com/watch?v=tFffUnSq7VA): Birgitta Böckeler, AI Native DevCon `42:01`
+1. [**Engineering Practices That Make Coding Agents Work**](https://www.youtube.com/watch?v=owmJyKVu5f8): Simon Willison, The Pragmatic Summit `28:19`
+1. [**AI-Friendly Code: The Missing Link for Speed With Quality**](https://www.youtube.com/watch?v=ciRTdOIhNCc): Adam Tornhill, GOTO Copenhagen `44:41`
+1. [**Software Fundamentals Matter More Than Ever**](https://www.youtube.com/watch?v=v4F1gFy-hqg): Matt Pocock, AI Engineer Europe `18:26`
 
 ### 2025
 
