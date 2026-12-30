@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/assets/banner.svg" alt="Must-watch AI coding" width="100%">
+  <img src=".github/assets/banner.svg" alt="Must-Watch AI Coding" width="100%">
 </p>
 
 # Must-Watch AI Coding
