@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/assets/banner.svg" alt="Must-watch AI coding" width="100%">
+</p>
+
 # Must-Watch AI Coding
 
 This is a collection of well-received conference talks about AI coding and building software with AI, covering topics such as coding agents, context engineering, specs, code review, shipping, and where AI-assisted development is headed.
